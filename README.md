@@ -315,36 +315,6 @@ To deploy this platform from ArduPilot SITL onto **3 real quadrotors**, each air
 
 ---
 
-### 2. Complete Hardware Pipeline Diagram (Topology B)
-
-```mermaid
-flowchart LR
-    GCS["Ground Laptop (GCS)"] <-->|"USB / Eth"| GR["Long-Range Telemetry (Ground)"]
-    GR <==>|"Long-Range RF Link"| AR["Long-Range Telemetry (Air - Drone 1 Only)"]
-    AR <-->|"USB / UART / Eth"| PI1
-
-    subgraph DRONE1["Drone 1 (SYSID = 1)"]
-        PI1["Raspberry Pi 1 (Agent + Relay Bridge + Mesh Dongle)"] <-->|"TELEM2 UART 921600"| FC1["Pixhawk / Cube FC 1"]
-        RC1["Safety RC RX 1"] --> FC1
-    end
-
-    subgraph DRONE2["Drone 2 (SYSID = 2)"]
-        PI2["Raspberry Pi 2 (Agent + Mesh Dongle)"] <-->|"TELEM2 UART 921600"| FC2["Pixhawk / Cube FC 2"]
-        RC2["Safety RC RX 2"] --> FC2
-    end
-
-    subgraph DRONE3["Drone 3 (SYSID = 3)"]
-        PI3["Raspberry Pi 3 (Agent + Mesh Dongle)"] <-->|"TELEM2 UART 921600"| FC3["Pixhawk / Cube FC 3"]
-        RC3["Safety RC RX 3"] --> FC3
-    end
-
-    PI1 <==>|"Pi-to-Pi IP Mesh (External Wi-Fi Dongle + 5dBi Antenna)"| PI2
-    PI2 <==>|"Pi-to-Pi IP Mesh (802.11s / Ad-Hoc)"| PI3
-    PI1 <==>|"Pi-to-Pi IP Mesh (802.11s / Ad-Hoc)"| PI3
-```
-
----
-
 ### 3. Component Bill of Materials (BOM — 3 Drones + Ground)
 
 | Subsystem | Component | Recommended Specification | Qty | Purpose |
