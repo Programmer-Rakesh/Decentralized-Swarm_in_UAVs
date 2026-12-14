@@ -76,24 +76,10 @@ The system connects the GCS, swarm agents, ArduPilot SITL, and Gazebo.
 ## 🔁 End-to-End Operational Mission Flow
 
 From operator planning on the GCS to synchronized takeoff, formation transit, mid-mission safety intervention (`ABORT MISSION` / `RTL`), and sequential home landing:
-
-```mermaid
-flowchart TD
-    A["Pre-Flight & Link Check (GCS + Agents Online)"] --> B["Mark Waypoints & Select Formation (Shape + Spacing d)"]
-    B --> C["Press AUTO MODE (Mission Broadcast to Swarm)"]
-    C --> D["PREP: Switch to GUIDED, Arm & Takeoff to Target Altitude"]
-    D --> E["WAIT: Hover Until All Drones Reach Flight Altitude"]
-    E --> F["FORM: Align Into Selected Shape (Polygon / Wedge / Line / Column)"]
-    F --> G["TRANSIT: Coordinated Flight Along Waypoints"]
-    G --> H{"Operator Action or Arrival?"}
-    H -- "Destination Reached" --> I["SETTLE & DONE: Hold Formation Overhead"]
-    H -- "ABORT MISSION Pressed" --> J["BRAKE Hold: Freeze All Drones In Place"]
-    J -- "RTL Pressed" --> K["Resume GUIDED & Climb +5m Safety Margin"]
-    H -- "RTL Pressed Mid-Flight" --> K
-    I -- "RTL Pressed" --> K
-    K --> L["Return Together in Formation to Launch Area Center"]
-    L --> M["Sequential Layered Landing (One-by-One Onto Original Home H1..Hn)"]
-```
+ 
+<p align="center">
+  <img src="Media/mission_flow.svg" alt="End-to-end operational mission flow" width="100%">
+</p>
 
 ---
 
