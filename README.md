@@ -109,15 +109,29 @@ Individual agents manage their vehicle state and formation references, supportin
 
 ### 3. Multi-UAV Simulation in Gazebo
 
-<p align="center">
-  <a href="https://youtu.be/cAJDP-TjUQA">
-    <img src="https://img.youtube.com/vi/cAJDP-TjUQA/maxresdefault.jpg" width="900" alt="Multi-UAV Swarm Simulation in Gazebo">
-  </a>
-</p>
+### 3. Multi-UAV Simulation in Gazebo
 
-<p align="center">
-  <b>▶️ <a href="https://youtu.be/cAJDP-TjUQA">Watch the full simulation on YouTube</a></b>
-</p>
+<table>
+  <tr>
+    <td width="45%" valign="middle">
+      <a href="https://youtu.be/cAJDP-TjUQA">
+        <img src="https://img.youtube.com/vi/cAJDP-TjUQA/maxresdefault.jpg" width="100%" alt="UAV Swarm Coordination video">
+      </a>
+    </td>
+    <td width="55%" valign="middle">
+      <h3>🎬 The swarm simulation is now on YouTube</h3>
+      <p>See the decentralized UAV swarm project in action, built with <b>ArduPilot SITL</b>, <b>Gazebo</b> and a custom <b>Ground Control Station</b>.</p>
+      <ul>
+        <li>Multiple simulated UAVs, each with its own swarm agent</li>
+        <li>Formation control and agent-to-agent coordination</li>
+        <li>Mission setup and monitoring from the GCS</li>
+      </ul>
+      <a href="https://youtu.be/cAJDP-TjUQA">
+        <img src="https://img.shields.io/badge/Watch_on-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube">
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
