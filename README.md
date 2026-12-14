@@ -47,7 +47,7 @@ The architecture is designed to operate seamlessly in simulation (`ArduPilot SIT
 The system connects the GCS, swarm agents, ArduPilot SITL, and Gazebo.
 
 <p align="center">
-  <img src="Media/simulation_pipeline.svg" alt="system_block_diagram.svg" width="850">
+  <img src="Media/system_block_diagram.svg" alt="Swarm system block diagram" width="100%">
 </p>
 
 ### How it works
