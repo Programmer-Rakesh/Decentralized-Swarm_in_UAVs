@@ -322,12 +322,6 @@ To prevent radio self-interference (especially on Drone 1 carrying three radios)
 
 ---
 
-### 6. Hardware Bring-Up & Field Testing Sequence
-
-<p align="center">
-  <img src="Media/bringup_sequence.svg" alt="Hardware bring-up and field testing sequence" width="100%">
-</p>
-
 <details>
 <summary><b>Detailed checklist</b></summary>
 
