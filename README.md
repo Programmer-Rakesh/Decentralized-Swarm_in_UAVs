@@ -272,21 +272,6 @@ To deploy this platform from ArduPilot SITL onto **3 real quadrotors**, each air
 
 ---
 
-### 3. Component Bill of Materials (BOM — 3 Drones + Ground)
-
-| Subsystem | Component | Recommended Specification | Qty | Purpose |
-|---|---|---|---|---|
-| **Airframe & Propulsion** | Quadrotor Frame, Motors, ESCs, Props | 450–550 mm frame, 4S/6S LiPo power train | 3 sets | Physical lift platform with payload space for Pi & mast antennas |
-| **Flight Controller** | Pixhawk 4 / 6C / Cube Orange | ArduCopter firmware (`SYSID_THISMAV = 1, 2, 3`) | 3 | Attitude stabilization, EKF3 state estimation, GPS hold |
-| **Companion Computer** | Raspberry Pi 4B / Pi 5 / Zero 2 W | Linux OS, Python 3, `pymavlink`, `mavlink-routerd` | 3 | Runs autonomous swarm agent on boot (`systemd`) |
-| **Companion Power** | Dedicated 5V 3A–5A UBEC | Regulated 5V DC from main battery PDB | 3 | Isolated Pi power to prevent voltage sags from Wi-Fi TX bursts |
-| **Position & Heading** | GNSS + Magnetometer Module | u-blox M9N / M10 GPS + external compass mast | 3 | Accurate outdoor lat/lon positioning & yaw alignment |
-| **Pi-to-Pi Mesh Radio** | External-Antenna USB Wi-Fi Adapter | Linux mesh chipset (e.g., MT7612U / RTL8812AU) + `5 dBi` omni antenna | 3 *(+1 if Topology A)* | Extends inter-drone IP range from ~50 m (PCB Wi-Fi) to **500 m – 1.5 km+** |
-| **Ground-to-Air Link** | Long-Range Telemetry Pair | **IP Link** (SIYI HM30 / Herelink / Ubiquiti Bridge) **or** **Serial RF** (RFD900x / 915 MHz w/ Pi 1 relay) | 1 pair | Links Ground Laptop to Drone 1's Pi (Topology B) or full mesh |
-| **Manual Safety Link** | RC Transmitter & Receivers | ExpressLRS (ELRS) / TBS Crossfire RX per drone | 1 TX + 3 RX | Instant hardware pilot switch override (`LOITER` / `BRAKE` / `RTL`) |
-
----
-
 ### 4. Flight Controller to Raspberry Pi Wiring & Parameters
 
 #### Physical Wiring (`Pixhawk TELEM2` ↔ `Raspberry Pi 40-Pin GPIO`)
