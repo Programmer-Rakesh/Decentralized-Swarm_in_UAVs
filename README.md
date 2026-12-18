@@ -107,6 +107,21 @@ Individual agents manage their vehicle state and formation references, supportin
 
 **Formation Diagnostics & Failsafe Hold View:** Real-time edge/diagonal spacing verification (`10.0 m`, `14.2 m`), per-drone flight mode status (`BRAKE` / `GUIDED`), and home-point retention (`H1`–`H4`) during mid-mission halts and recovery tests.
 
+---
+
+### 4. Gazebo Simulation Screenshots
+
+<p align="center">
+  <img src="Media/gazebo1.png" width="49%" alt="Gazebo UAV Swarm Simulation View 1">
+  <img src="Media/gazebo2.png" width="49%" alt="Gazebo UAV Swarm Simulation View 2">
+</p>
+
+<p align="center">
+  <b>Gazebo Simulation — Multi-UAV Environment</b>
+</p>
+
+---
+
 ### 3. Multi-UAV Simulation in Gazebo
 
 <table>
