@@ -109,8 +109,6 @@ Individual agents manage their vehicle state and formation references, supportin
 
 ### 3. Multi-UAV Simulation in Gazebo
 
-### 3. Multi-UAV Simulation in Gazebo
-
 <table>
   <tr>
     <td width="45%" valign="middle">
